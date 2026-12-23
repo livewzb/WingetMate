@@ -1,0 +1,22 @@
+# build output
+build/
+dist/
+*.spec
+
+# local dev data / caches
+.devdata*/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+*.tmp
+*.part
+*.bak
+*.old
+*.miora
