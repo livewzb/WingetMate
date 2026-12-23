@@ -444,19 +444,25 @@ python tests\test_ui_layout.py
 - **安装器静默参数**：NSIS 安装包的 `/S`、Inno Setup 的 `/VERYSILENT /SUPPRESSMSGBOXES /NORESTART`（[Inno Setup 官方文档](https://jrsoftware.org/ishelp/)）、`msiexec` 的标准静默参数；个别项目的参数以其源码 / 打包脚本为准（例如 BatteryHub 的 `/S /nolaunch /nonotify` 来自其仓库 `setup.rs`，海克斯大乱斗助手来自其仓库 `packaging/LolHex.iss`）。
 - **未内置但文档中出现过的示例**：微信官网（`windows.weixin.qq.com`）——仅作示范，微信本体已由 winget 清单覆盖。
 
-### 4. 界面素材
+### 4. 关于「设置」与交互
+
+- 本项目的全部设置项（定时检查间隔、自动更新开关、忽略名单、下载与保存位置、开机自启 / 计划任务、123 云盘 Token 等）均由本项目**自行设计**，保存在自己数据目录的 `settings.json` 里；不读取、也不修改其他软件的配置文件。命令行参数沿用 winget 的公开约定（`winget install / upgrade / search`、`--silent`、`--accept-source-agreements`）。
+- 「隐藏 winget 更新 / 忽略名单」对应 winget 自身的 pin / skip 习惯与 UniGetUI 的隐藏更新功能，但存储与实现在本项目内独立完成（`hiddenWingetIds` / `hiddenWingetNames`）。
+- 界面布局（侧栏 6 页、三张统计卡、来源标签、底部操作栏）参考了 UniGetUI 等现代软件的常见组织方式；图标与配色为本项目自制（见下）。
+
+### 5. 界面素材
 
 - 应用图标：由 `tests/make_icon.py`（Pillow）生成，为项目自制。
 - 界面里的线性 SVG 图标：采用 24×24 线性图标风格（与 [Feather Icons](https://feathericons.com/)（MIT）/ [Lucide](https://lucide.dev/)（ISC）等开源线性图标风格一致），路径由本项目手写维护在 `wingetmate/ui/theme.py`，未直接打包其图标文件。
 - 截图：`tests/shot.py` 与开发脚本渲染生成，仅作展示。
 
-### 5. 开发方式
+### 6. 开发方式
 
 本项目由使用者在 **[WorkBuddy](https://www.workbuddy.cn/)（CodeBuddy）** 里与 AI 编程助手协作完成：需求、选型、验收与真机测试由使用者负责，大部分代码、规则与文档由 AI 助手编写；不同阶段用过不同的模型，界面与代码风格曾出现不统一（1.9.1 起做过一轮统一整理）。因此如果你读代码时觉得「这样写也行但另一种写法更好」，很正常——欢迎提 Issue / PR。
 
 以及测试过程中被检查、被更新的每一位**软件作者**：感谢你们把软件放到官网、GitHub 与网盘分享里，让规则有东西可盯。（规则里的版本号与颜色，最终都属于他们。）
 
-### 6. 不想被收录？
+### 7. 不想被收录？
 
 内置规则只是对公开页面的只读抓取，不包含任何软件的安装包本体。如果你是某个软件的作者 / 站点管理员，不希望自己的页面被检查或不想出现在内置示例里，欢迎提 Issue，我会移除对应规则。
 
