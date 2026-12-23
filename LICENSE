@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Third-party components bundled with or used by WingetMate are distributed under
-their own licenses; see the "引用、参考与致谢" section in README.md. In
-particular, wingetmate/resources/bin/7zr.exe is part of 7-Zip (Igor Pavlov,
-GNU LGPL) and is not covered by the MIT license above.

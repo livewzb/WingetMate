@@ -1,0 +1,6 @@
+WingetMate bundles or uses the following third-party components; they are NOT covered by the MIT license of this project:/n/n- wingetmate/resources/bin/7zr.exe — part of 7-Zip (Igor Pavlov), GNU LGPL (https://www.7-zip.org/)
+- PySide6 / Qt for Python — LGPL-3.0 (bundled into the packaged executable by PyInstaller)
+- PyInstaller bootloader — GPL-2.0 with the bootloader exception
+- Windows built-in tar.exe (bsdtar / libarchive) — used at runtime only, BSD-2-Clause
+
+See the "引用、参考与致谢" section in README.md for the full attribution list (ideas, protocols, data sources and libraries).
